@@ -129,7 +129,7 @@
               rotation-per-second="18deg"
               environment-image="${envUrl(activeEnv)}"
               tone-mapping="agx"
-              exposure="1.05"
+              exposure="1.0"
               shadow-intensity="0.75"
               shadow-softness="0.85"
               interaction-prompt="none"
