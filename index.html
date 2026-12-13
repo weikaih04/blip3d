@@ -22,6 +22,7 @@
       </a>
       <nav class="nav-links">
         <a href="#video">Video</a>
+        <a href="#compositionality">Compositionality</a>
         <a href="#gallery">3D Comparisons</a>
         <a href="#pbr">PBR &amp; Apps</a>
         <a href="#results">Results</a>
@@ -121,6 +122,24 @@
           <p>Full 3-stage training recipe, data toolkit, pretrained checkpoints, and blip3d-test200 scoring suite.</p>
         </div>
       </div>
+    </section>
+
+    <!-- Compositional Text-to-3D Video -->
+    <section id="compositionality" class="container section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Compositional Text-to-3D Showcase</h2>
+          <p class="section-sub">Synchronized 3-way 3D comparisons against TRELLIS-text-XL and TIGON on multi-object, spatial-order, and attribute-binding prompts—all rendered from the exact same text prompt.</p>
+        </div>
+      </div>
+      <div class="video-frame">
+        <video controls playsinline preload="metadata" poster="assets/video/compositionality_poster.webp">
+          <source src="assets/video/blip3d_compositionality.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <p class="section-caption">
+        <strong>Accurate multi-attribute &amp; spatial binding.</strong> BLIP-3D follows exact vertical stacking (red/green/blue books with candle, red/yellow/green traffic light), multi-part attribute binding (white rabbit with black top hat, red bow tie &amp; yellow umbrella), and complex material composition.
+      </p>
     </section>
 
     <!-- Interactive 3D Comparison Showcase -->
